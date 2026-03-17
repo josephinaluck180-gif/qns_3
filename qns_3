@@ -1,0 +1,14 @@
+# Constants based on the problem
+consumption_rate_per_hour = 2.5
+fuel_cost_per_liter = 1800
+operating_hours = 5
+
+# 1. Calculate the total fuel consumed
+total_fuel_consumed = consumption_rate_per_hour * operating_hours
+
+# 2. Calculate the total fuel cost
+total_fuel_cost = total_fuel_consumed * fuel_cost_per_liter
+
+# Displaying the results
+print(f"Total fuel consumed: {total_fuel_consumed} liters")
+print(f"Total fuel cost: {total_fuel_cost:,} RWF")
